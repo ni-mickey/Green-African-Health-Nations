@@ -63,3 +63,66 @@
 @keyframes forest-ken-burns{from{transform:scale(1)}to{transform:scale(1.09) translate3d(-1.2%,.5%,0)}}
 @media(max-width:680px){.home-forest .hero{min-height:650px}.home-forest .focus-grid{gap:12px}.home-forest .focus-card:hover{transform:translateY(-3px)}.home-forest .split-feature{padding:20px;gap:28px}.home-forest .focus-body{min-height:235px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.home-forest *, .home-forest *::before,.home-forest *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.home-reveal.reveal-pending{opacity:1;transform:none}.scroll-progress>span{transition:none}}
+
+
+/* Inner public pages: carry the Home forest atmosphere through the full site. */
+.inner-forest{position:relative;isolation:isolate;min-height:65vh;background:#0f291e;color:#fff;overflow:clip}
+.inner-forest::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(135deg,rgba(15,41,30,.90),rgba(27,67,50,.84)),url('/images/hero-forest.jpg'),url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=90');background-size:cover;background-position:center;background-repeat:no-repeat}
+body:has(.inner-forest) .header{background:rgba(15,41,30,.91);border-bottom:1px solid rgba(216,243,220,.16);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+body:has(.inner-forest) .brand{color:#fff}
+body:has(.inner-forest) .brand-mark{background:rgba(216,243,220,.14);color:#d8f3dc}
+body:has(.inner-forest) .nav-links>a{color:#d8f3dc}
+body:has(.inner-forest) .nav-links>a.active{color:#eab308}
+body:has(.inner-forest) .nav-links .nav-cta{background:#eab308;color:#173624}
+body:has(.inner-forest) .mobile-toggle{color:#fff}
+.inner-forest .page-intro,.inner-forest .section-pad,.inner-forest .values-section{background:transparent;color:#fff}
+.inner-forest .page-intro h1,.inner-forest .programme-info h2,.inner-forest .value-item h3,.inner-forest .belief-grid h3,.inner-forest .contact-form h3,.inner-forest .empty-state h2,.inner-forest .project-card h3,.inner-forest .news-card h3,.inner-forest .about-text h2,.inner-forest .values-section h2,.inner-forest .detail-content h2,.inner-forest .involve-copy h2,.inner-forest .partner-panel h2,.inner-forest .contact-layout h2{color:#fff}
+.inner-forest .page-intro h1 em,.inner-forest h2 em,.inner-forest .page-intro h1 em{color:#d8f3dc}
+.inner-forest .page-intro p,.inner-forest .about-text>p,.inner-forest .belief-grid p,.inner-forest .value-item p,.inner-forest .programme-info>p,.inner-forest .detail-content>div>p,.inner-forest .project-card p,.inner-forest .news-card p,.inner-forest .involve-copy>p,.inner-forest .partner-panel>p,.inner-forest .contact-layout>div>p{color:rgba(255,255,255,.82)}
+.inner-forest .eyebrow{color:#d8f3dc}
+.inner-forest .eyebrow>span{background:#eab308}
+.inner-forest .text-link{color:#f5d36a}
+.inner-forest .programme-row,.inner-forest .about-photo,.inner-forest .belief-grid>div,.inner-forest .value-item,.inner-forest .detail-aside,.inner-forest .notice,.inner-forest .empty-state,.inner-forest .project-card,.inner-forest .news-card,.inner-forest .partner-panel,.inner-forest .contact-form,.inner-forest .public-form,.inner-forest .contact-note{border:1px solid rgba(216,243,220,.2);border-radius:12px;background:rgba(240,255,244,.10);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 38px rgba(0,0,0,.16)}
+.inner-forest .about-photo{min-height:420px}
+.inner-forest .belief-grid>div,.inner-forest .value-item{padding:20px}
+.inner-forest .belief-grid svg,.inner-forest .value-item>span{color:#eab308}
+.inner-forest .values-grid{gap:14px}
+.inner-forest .programme-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.inner-forest .programme-row{display:grid;grid-template-columns:36px 112px minmax(0,1fr);gap:16px;padding:18px;align-items:start;border-bottom:1px solid rgba(216,243,220,.2)}
+.inner-forest .programme-number{color:#f5d36a}
+.inner-forest .programme-image{height:130px;border-radius:8px}
+.inner-forest .programme-info h2{font-size:19px;line-height:1.3}
+.inner-forest .programme-info>p{font-size:12px}
+.inner-forest .programme-stories{grid-column:2/-1}
+.inner-forest .programme-story>span{color:#d8f3dc}
+.inner-forest .programme-row .text-link{color:#f5d36a}
+.inner-forest .detail-aside{color:#fff}
+.inner-forest .detail-aside p{color:#d8f3dc}
+.inner-forest .detail-aside a{color:#f5d36a}
+.inner-forest .notice{color:#d8f3dc}
+.inner-forest .notice p{color:#e7f3e8}
+.inner-forest .empty-state>svg,.inner-forest .news-icon{color:#eab308}
+.inner-forest .news-icon{background:rgba(216,243,220,.12)}
+.inner-forest .status-pill{background:rgba(216,243,220,.16);color:#d8f3dc}
+.inner-forest .project-card small,.inner-forest .news-card small{color:#d8f3dc}
+.inner-forest .partner-panel{padding:35px}
+.inner-forest .contact-form{padding:30px}
+.inner-forest .contact-form label,.inner-forest .public-form label{color:#e8f5e9}
+.inner-forest .contact-note{display:flex;gap:13px;align-items:center;padding:15px;margin-top:14px;color:#eab308}
+.inner-forest .contact-note b,.inner-forest .contact-note span{display:block;color:#fff}
+.inner-forest .contact-note span{font-size:12px;color:#d8f3dc;margin-top:4px}
+.inner-forest .contact-form input,.inner-forest .contact-form textarea,.inner-forest .public-form input,.inner-forest .public-form textarea{background:rgba(255,255,255,.96);color:#173624;border:1px solid rgba(216,243,220,.45)}
+.inner-forest .contact-form input:focus,.inner-forest .contact-form textarea:focus,.inner-forest .public-form input:focus,.inner-forest .public-form textarea:focus{border-color:#eab308;box-shadow:0 0 0 3px rgba(234,179,8,.16)}
+.inner-forest .form-note{color:#d8f3dc}
+.inner-forest .form-success{background:rgba(216,243,220,.14);color:#fff;border:1px solid rgba(216,243,220,.22)}
+.inner-forest .form-success p{color:#d8f3dc}
+.inner-forest .button{background:#eab308;border-color:#eab308;color:#173624;box-shadow:0 7px 20px rgba(0,0,0,.16)}
+.inner-forest .button:hover{background:#f6d56b;border-color:#f6d56b;transform:translateY(-3px) scale(1.015);box-shadow:0 12px 28px rgba(234,179,8,.18)}
+.inner-forest .programme-row,.inner-forest .project-card,.inner-forest .news-card,.inner-forest .value-item,.inner-forest .belief-grid>div,.inner-forest .contact-form,.inner-forest .public-form,.inner-forest .partner-panel,.inner-forest .about-photo,.inner-forest .notice,.inner-forest .empty-state,.inner-forest .detail-aside{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease,background .35s ease}
+.inner-forest .programme-row:hover,.inner-forest .project-card:hover,.inner-forest .news-card:hover,.inner-forest .value-item:hover,.inner-forest .belief-grid>div:hover{transform:translateY(-5px);border-color:rgba(234,179,8,.48);box-shadow:0 20px 42px rgba(0,0,0,.24),0 0 20px rgba(234,179,8,.08)}
+.inner-forest .reveal-pending{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}
+.inner-forest .reveal-pending.reveal-in{opacity:1;transform:translateY(0)}
+.inner-forest .motto-section{background:linear-gradient(120deg,rgba(9,37,25,.94),rgba(27,67,50,.92));border-top:1px solid rgba(216,243,220,.16)}
+@media(max-width:900px){.inner-forest .programme-list{grid-template-columns:1fr}.inner-forest .programme-row{grid-template-columns:36px 145px minmax(0,1fr)}}
+@media(max-width:680px){body:has(.inner-forest) .nav-links{background:rgba(15,41,30,.98)}.inner-forest .programme-row{grid-template-columns:25px 90px minmax(0,1fr);gap:10px;padding:13px}.inner-forest .programme-image{height:112px}.inner-forest .programme-info h2{font-size:15px}.inner-forest .programme-stories{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.inner-forest .programme-story-image{height:95px}.inner-forest .about-photo{min-height:300px}.inner-forest .partner-panel,.inner-forest .contact-form{padding:22px 18px}.inner-forest .belief-grid>div,.inner-forest .value-item{padding:15px}}
+@media(prefers-reduced-motion:reduce){.inner-forest *, .inner-forest *::before,.inner-forest *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.inner-forest .reveal-pending{opacity:1;transform:none}}
