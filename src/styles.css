@@ -14,3 +14,52 @@
 .programme-story>span{display:block;margin-top:7px;color:var(--green);font:600 11px Manrope;line-height:1.45}
 @media(max-width:900px){.visual-story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.programme-row{grid-template-columns:35px 190px minmax(0,1fr)}.programme-stories{grid-column:2 / -1}}
 @media(max-width:680px){.visual-story-grid{grid-template-columns:1fr 1fr;gap:14px}.visual-story-image{height:145px}.visual-story-card h3{font-size:12px}.programme-row{grid-template-columns:28px 105px minmax(0,1fr);gap:12px}.programme-stories{grid-column:1 / -1;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.programme-story-image{height:105px}.field-intro{margin-top:0}}
+
+
+/* Home page: immersive forest canopy, glass surfaces and motion. */
+.scroll-progress{position:absolute;top:0;left:0;right:0;height:3px;background:rgba(15,41,30,.12);z-index:2}
+.scroll-progress>span{display:block;height:100%;width:0;background:#eab308;box-shadow:0 0 10px rgba(234,179,8,.55);transition:width .08s linear}
+.home-forest{position:relative;isolation:isolate;overflow:clip;background:#0f291e;color:#fff}
+.home-forest::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(135deg,rgba(15,41,30,.94),rgba(27,67,50,.88)),url('/images/hero-forest.jpg'),url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=90');background-size:cover;background-position:center;background-repeat:no-repeat}
+.home-forest .hero{isolation:isolate;overflow:hidden;background-color:#0f291e}
+.home-forest .hero::before{content:"";position:absolute;inset:-4%;z-index:-1;background-image:linear-gradient(90deg,rgba(9,37,25,.78),rgba(9,37,25,.34) 58%,rgba(9,37,25,.12)),url('/images/hero-forest.jpg'),url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=90');background-position:center;background-size:cover;animation:forest-ken-burns 34s ease-in-out infinite alternate;will-change:transform}
+.home-forest .hero{background-image:none!important}
+.home-forest .hero-content,.home-forest .hero-caption{position:relative;z-index:1}
+.home-forest .hero h1 em,.home-forest .statement-inner h2 em{color:#d8f3dc}
+.home-forest .intro-section,.home-forest .focus-section,.home-forest .section-pad{background:transparent}
+.home-forest .eyebrow{color:#d8f3dc}
+.home-forest .eyebrow>span{background:#eab308}
+.home-forest h2,.home-forest h3{color:#fff}
+.home-forest .intro-grid h2 em,.home-forest .section-heading h2 em,.home-forest .split-copy h2 em{color:#d8f3dc}
+.home-forest .intro-copy p,.home-forest .split-copy>p{color:rgba(255,255,255,.82)}
+.home-forest .intro-copy .lead{color:#fff}
+.home-forest .text-link{color:#f5d36a}
+.home-forest .focus-section{background:linear-gradient(180deg,rgba(9,31,22,.16),rgba(9,31,22,.3))}
+.home-forest .focus-card{overflow:hidden;border:1px solid rgba(216,243,220,.2);border-radius:10px;background:rgba(240,255,244,.11);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 12px 35px rgba(0,0,0,.16);transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease,background .35s ease}
+.home-forest .focus-card:hover{transform:translateY(-8px) scale(1.015);border-color:rgba(234,179,8,.65);background:rgba(240,255,244,.16);box-shadow:0 22px 48px rgba(0,0,0,.28),0 0 22px rgba(234,179,8,.12)}
+.home-forest .focus-image{height:180px}
+.home-forest .focus-image>span{background:#eab308;color:#173624;border-radius:3px}
+.home-forest .focus-body{min-height:225px;padding:22px 20px 38px}
+.home-forest .card-kicker{color:#f3d879}
+.home-forest .focus-body h3{color:#fff}
+.home-forest .focus-body>p:not(.card-kicker){color:#d8f3dc}
+.home-forest .round-arrow{border-color:rgba(216,243,220,.45);color:#f5d36a}
+.home-forest .statement-section{border-top:1px solid rgba(216,243,220,.14);border-bottom:1px solid rgba(216,243,220,.14)}
+.home-forest .split-feature{padding:30px;border:1px solid rgba(216,243,220,.2);border-radius:14px;background:rgba(240,255,244,.09);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 18px 50px rgba(0,0,0,.18)}
+.home-forest .split-image{border-radius:9px;box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.home-forest .check-list li{color:#e8f5e9}
+.home-forest .check-list svg{color:#eab308;flex:0 0 auto}
+.home-forest .cta-band{background:linear-gradient(100deg,rgba(10,39,27,.94),rgba(27,67,50,.9));border-top:1px solid rgba(216,243,220,.18)}
+.home-forest .button{box-shadow:0 7px 20px rgba(0,0,0,.16);transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.home-forest .button:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 12px 28px rgba(234,179,8,.18)}
+.home-forest .button-light{background:#eab308;border-color:#eab308;color:#173624}
+.home-forest .button-light:hover{background:#f6d56b;border-color:#f6d56b}
+.home-reveal.reveal-pending{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.home-reveal.reveal-in{opacity:1;transform:translateY(0)}
+.focus-grid .focus-card:nth-child(1){transition-delay:.04s}
+.focus-grid .focus-card:nth-child(2){transition-delay:.12s}
+.focus-grid .focus-card:nth-child(3){transition-delay:.2s}
+.focus-grid .focus-card:nth-child(4){transition-delay:.28s}
+@keyframes forest-ken-burns{from{transform:scale(1)}to{transform:scale(1.09) translate3d(-1.2%,.5%,0)}}
+@media(max-width:680px){.home-forest .hero{min-height:650px}.home-forest .focus-grid{gap:12px}.home-forest .focus-card:hover{transform:translateY(-3px)}.home-forest .split-feature{padding:20px;gap:28px}.home-forest .focus-body{min-height:235px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.home-forest *, .home-forest *::before,.home-forest *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.home-reveal.reveal-pending{opacity:1;transform:none}.scroll-progress>span{transition:none}}
